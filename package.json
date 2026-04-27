@@ -10,7 +10,7 @@
     "check": "vue-tsc --noEmit && eslint",
     "format": "prettier --write src",
     "dev": "vite",
-    "build": "npm run check && npm run format && npm version patch --no-git-tag-version false && vite build --emptyOutDir"
+    "build": "npm run check && npm run format && npm version patch --no-git-tag-version && vite build --emptyOutDir"
   },
   "dependencies": {
     "@mdi/font": "^7.4.47",
