@@ -1,0 +1,15 @@
+{
+  "extends": "@vue/tsconfig/tsconfig.json",
+  "compilerOptions": {
+    "allowSyntheticDefaultImports": true,
+    "composite": true,
+    "importHelpers": true,
+    "lib": ["ESNext", "DOM"],
+    "sourceMap": true,
+    "paths": {
+      "@/*": ["./src/*"]
+    }
+  },
+  "include": ["./package.json", "src/**/*", "vite-env.d.ts", "src/locales/en.json", "src/locales/pl.json"],
+  "exclude": ["./node_modules/**/*"]
+}

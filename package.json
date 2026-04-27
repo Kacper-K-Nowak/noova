@@ -1,0 +1,42 @@
+{
+  "name": "noova",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "author": {
+    "name": "kacper.nowak"
+  },
+  "scripts": {
+    "check": "vue-tsc --noEmit && eslint",
+    "format": "prettier --write src",
+    "dev": "vite",
+    "build": "npm run check && npm run format && npm version patch --no-git-tag-version false && vite build --emptyOutDir"
+  },
+  "dependencies": {
+    "@mdi/font": "^7.4.47",
+    "roboto-fontface": "^0.10.0"
+  },
+  "devDependencies": {
+    "@intlify/eslint-plugin-vue-i18n": "^4.3.0",
+    "@types/node": "^25.6.0",
+    "@vitejs/plugin-vue": "^6.0.5",
+    "@vue/eslint-config-prettier": "^10.0.0",
+    "@vue/eslint-config-typescript": "^14.1.1",
+    "@vue/tsconfig": "^0.9.1",
+    "@vueuse/core": "^14.2.1",
+    "esbuild": "^0.28.0",
+    "eslint": "^10.2.0",
+    "eslint-plugin-vue": "^10.8.0",
+    "pinia": "^3.0.4",
+    "prettier": "^3.3.3",
+    "sweetalert2": "^11.26.24",
+    "typescript": "^6.0.2",
+    "vite": "^8.0.8",
+    "vite-plugin-vuetify": "^2.0.4",
+    "vue": "^3.5.12",
+    "vue-i18n": "^11.3.2",
+    "vue-router": "^5.0.4",
+    "vue-tsc": "^3.2.6",
+    "vuetify": "^4.0.5"
+  }
+}
