@@ -38,12 +38,15 @@ onMounted(async () => {
           <v-card color="surface-light" rounded="lg" elevation="0" class="pa-2" style="border: 1px solid rgba(201, 169, 110, 0.15)">
             <v-row no-gutters>
               <v-col v-for="i in 3" :key="i" cols="4" class="pa-1">
-                <div
-                  class="d-flex align-center justify-center rounded"
-                  style="height: 140px; background: linear-gradient(135deg, rgba(201,169,110,0.06), rgba(30,80,180,0.04))"
-                >
-                  <v-icon size="40" color="primary">mdi-image-outline</v-icon>
-                </div>
+                <v-img
+                  :src="featuredProduct?.gallery[i]"
+                  contain
+                  class="h-100"
+                  cover
+                  height="300"
+                  rounded="lg"
+                  v-if="featuredProduct?.gallery && featuredProduct.gallery.length >= i"
+                />
               </v-col>
             </v-row>
           </v-card>
@@ -52,12 +55,7 @@ onMounted(async () => {
 
       <!-- Product cards grid -->
       <v-row>
-        <v-col
-          v-for="product in gridProducts"
-          :key="product.id"
-          cols="12"
-          sm="6"
-        >
+        <v-col v-for="product in gridProducts" :key="product.id" cols="12" sm="6">
           <ProductCard :product="product" />
         </v-col>
       </v-row>

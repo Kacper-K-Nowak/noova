@@ -7,28 +7,15 @@ defineProps<{
 </script>
 
 <template>
-  <v-card
-    color="surface-light"
-    rounded="lg"
-    class="product-card h-100 d-flex flex-column"
-    elevation="0"
-  >
+  <v-card color="surface-light" rounded="lg" class="product-card h-100 d-flex flex-column" elevation="0">
     <!-- Image placeholder -->
     <div class="image-placeholder d-flex align-center justify-center" :style="{ height: '200px' }">
-      <v-icon size="64" color="primary" class="placeholder-icon">mdi-image-outline</v-icon>
-      <span class="text-caption text-medium-emphasis ml-2">Product Image</span>
+      <v-img :src="product.imageUrl" contain class="h-100" cover />
     </div>
 
     <v-card-text class="d-flex flex-column flex-grow-1 pa-4">
       <!-- Rating -->
-      <v-rating
-        :model-value="product.rating"
-        color="primary"
-        density="compact"
-        size="x-small"
-        readonly
-        class="mb-1"
-      />
+      <v-rating :model-value="product.rating" color="primary" density="compact" size="x-small" readonly class="mb-1" />
 
       <!-- Title -->
       <div class="text-subtitle-1 font-weight-bold mb-1">{{ product.name }}</div>
@@ -56,7 +43,9 @@ defineProps<{
 <style scoped>
 .product-card {
   border: 1px solid rgba(201, 169, 110, 0.15);
-  transition: border-color 0.3s, transform 0.3s;
+  transition:
+    border-color 0.3s,
+    transform 0.3s;
 }
 
 .product-card:hover {

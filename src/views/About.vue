@@ -8,7 +8,13 @@
     <!-- Story section -->
     <v-row class="mb-12">
       <v-col cols="12" md="6">
-        <v-card color="surface-light" rounded="lg" elevation="0" class="h-100 d-flex align-center justify-center" style="min-height: 300px; border: 1px solid rgba(201,169,110,0.15)">
+        <v-card
+          color="surface-light"
+          rounded="lg"
+          elevation="0"
+          class="h-100 d-flex align-center justify-center"
+          style="min-height: 300px; border: 1px solid rgba(201, 169, 110, 0.15)"
+        >
           <div class="text-center pa-8">
             <v-icon size="80" color="primary">mdi-image-outline</v-icon>
             <div class="text-caption text-medium-emphasis mt-2">Team / Office Photo</div>
@@ -18,12 +24,14 @@
       <v-col cols="12" md="6" class="d-flex align-center">
         <div>
           <div class="text-overline text-primary mb-2">Our Story</div>
-          <h2 class="text-h5 font-weight-bold mb-4">Founded in 2021</h2>
+          <h2 class="text-h5 font-weight-bold mb-4">111111</h2>
           <p class="text-body-1 text-medium-emphasis mb-4">
-            Noova was born from a simple observation: billions of people spend over 90% of their time indoors, disconnected from the natural sky. Our founders, a team of optical engineers and lighting designers, set out to recreate the feeling of looking up at an open sky — right from your ceiling.
+            lorem ipsum dolor sit amet, consectetur adipiscing elit. Sed euismod, nunc ut laoreet tincidunt, nunc nisl aliquam nunc, eget
+            aliquam nisl nunc eget nunc. Sed euismod, nunc ut laoreet tincidunt, nunc nisl aliquam nunc, eget aliquam nisl nunc eget nunc.
           </p>
           <p class="text-body-1 text-medium-emphasis">
-            Today, our patented skylight simulation technology is installed in offices, hospitals, homes, and public spaces across 14 countries.
+            lorem ipsum dolor sit amet, consectetur adipiscing elit. Sed euismod, nunc ut laoreet tincidunt, nunc nisl aliquam nunc, eget
+            aliquam nisl nunc eget nunc. Sed euismod, nunc ut laoreet tincidunt, nunc nisl aliquam nunc, eget aliquam nisl nunc eget nunc.
           </p>
         </div>
       </v-col>
@@ -44,6 +52,7 @@
     <!-- Team -->
     <h2 class="text-h5 font-weight-bold text-center mb-8">Leadership</h2>
     <v-row>
+      <v-spacer />
       <v-col v-for="member in team" :key="member.name" cols="12" sm="6" md="3">
         <v-card color="surface-light" rounded="lg" elevation="0" class="text-center pa-5 h-100">
           <v-avatar size="80" color="surface-variant" class="mb-3">
@@ -53,6 +62,7 @@
           <div class="text-caption text-primary">{{ member.role }}</div>
         </v-card>
       </v-col>
+      <v-spacer />                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                    
     </v-row>
   </v-container>
 </template>
@@ -66,10 +76,8 @@ const values = [
 ];
 
 const team = [
-  { name: 'Elena Vasquez', role: 'CEO & Co-Founder' },
-  { name: 'Thomas Chen', role: 'CTO & Co-Founder' },
-  { name: 'Markus Bauer', role: 'VP of Engineering' },
-  { name: 'Sophia Kim', role: 'Head of Design' }
+  { name: 'imie nazwisko', role: 'CEO & Co-Founder' },
+  { name: 'imie nazwisko', role: 'CTO & Co-Founder' }
 ];
 </script>
 

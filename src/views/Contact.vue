@@ -21,28 +21,15 @@ const subjects = ['General Inquiry', 'Product Information', 'Custom Solution', '
     <v-row>
       <!-- Contact form -->
       <v-col cols="12" md="7">
-        <v-card color="surface-light" rounded="lg" elevation="0" class="pa-6" style="border: 1px solid rgba(201,169,110,0.15)">
+        <v-card color="surface-light" rounded="lg" elevation="0" class="pa-6" style="border: 1px solid rgba(201, 169, 110, 0.15)">
           <div class="text-h6 font-weight-bold mb-4">Send us a message</div>
           <v-form>
             <v-row dense>
               <v-col cols="12" sm="6">
-                <v-text-field
-                  v-model="form.name"
-                  label="Full Name"
-                  variant="outlined"
-                  density="comfortable"
-                  color="primary"
-                />
+                <v-text-field v-model="form.name" label="Full Name" variant="outlined" density="comfortable" color="primary" />
               </v-col>
               <v-col cols="12" sm="6">
-                <v-text-field
-                  v-model="form.email"
-                  label="Email"
-                  type="email"
-                  variant="outlined"
-                  density="comfortable"
-                  color="primary"
-                />
+                <v-text-field v-model="form.email" label="Email" type="email" variant="outlined" density="comfortable" color="primary" />
               </v-col>
               <v-col cols="12">
                 <v-select
@@ -55,18 +42,10 @@ const subjects = ['General Inquiry', 'Product Information', 'Custom Solution', '
                 />
               </v-col>
               <v-col cols="12">
-                <v-textarea
-                  v-model="form.message"
-                  label="Message"
-                  variant="outlined"
-                  color="primary"
-                  rows="5"
-                />
+                <v-textarea v-model="form.message" label="Message" variant="outlined" color="primary" rows="5" />
               </v-col>
               <v-col cols="12">
-                <v-btn color="primary" variant="flat" rounded="pill" size="large" class="text-uppercase">
-                  Send Message
-                </v-btn>
+                <v-btn color="primary" variant="flat" rounded="pill" size="large" class="text-uppercase"> Send Message </v-btn>
               </v-col>
             </v-row>
           </v-form>
@@ -75,7 +54,7 @@ const subjects = ['General Inquiry', 'Product Information', 'Custom Solution', '
 
       <!-- Contact info -->
       <v-col cols="12" md="5">
-        <v-card color="surface-light" rounded="lg" elevation="0" class="pa-6 mb-4" style="border: 1px solid rgba(201,169,110,0.15)">
+        <v-card color="surface-light" rounded="lg" elevation="0" class="pa-6 mb-4" style="border: 1px solid rgba(201, 169, 110, 0.15)">
           <div class="text-h6 font-weight-bold mb-4">Get in touch</div>
 
           <div v-for="info in contactInfo" :key="info.label" class="d-flex align-start mb-4">
@@ -88,8 +67,11 @@ const subjects = ['General Inquiry', 'Product Information', 'Custom Solution', '
         </v-card>
 
         <!-- Map placeholder -->
-        <v-card color="surface-light" rounded="lg" elevation="0" style="border: 1px solid rgba(201,169,110,0.15)">
-          <div class="d-flex align-center justify-center" style="height: 200px; background: linear-gradient(135deg, rgba(201,169,110,0.06), rgba(30,80,180,0.04))">
+        <v-card color="surface-light" rounded="lg" elevation="0" style="border: 1px solid rgba(201, 169, 110, 0.15)">
+          <div
+            class="d-flex align-center justify-center"
+            style="height: 200px; background: linear-gradient(135deg, rgba(201, 169, 110, 0.06), rgba(30, 80, 180, 0.04))"
+          >
             <div class="text-center">
               <v-icon size="48" color="primary">mdi-map-marker-outline</v-icon>
               <div class="text-caption text-medium-emphasis mt-2">Map Placeholder</div>
@@ -103,9 +85,9 @@ const subjects = ['General Inquiry', 'Product Information', 'Custom Solution', '
 
 <script lang="ts">
 const contactInfo = [
-  { icon: 'mdi-map-marker-outline', label: 'Address', value: 'Noova HQ, Kurfürstendamm 42, 10719 Berlin, Germany' },
-  { icon: 'mdi-email-outline', label: 'Email', value: 'hello@noova.com' },
-  { icon: 'mdi-phone-outline', label: 'Phone', value: '+49 30 123 4567' },
-  { icon: 'mdi-clock-outline', label: 'Hours', value: 'Mon – Fri, 9:00 – 18:00 CET' }
+  { icon: 'mdi-map-marker-outline', label: 'Address', value: 'a1' },
+  { icon: 'mdi-email-outline', label: 'Email', value: 'example@noova.com' },
+  { icon: 'mdi-phone-outline', label: 'Phone', value: '+48 123 456 789' },
+  { icon: 'mdi-clock-outline', label: 'Hours', value: 'Mon - Fri, 9:00 - 18:00' }
 ];
 </script>

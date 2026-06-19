@@ -24,10 +24,7 @@ const { carouselItems } = storeToRefs(store);
         <v-row no-gutters class="h-100">
           <!-- Image side -->
           <v-col cols="5" class="d-flex align-center justify-center">
-            <div class="text-center pa-4">
-              <v-icon size="64" color="primary">mdi-headphones</v-icon>
-              <div class="text-caption text-medium-emphasis mt-2">Product Image</div>
-            </div>
+            <v-img :src="item.imageUrl" contain class="h-100" height="280" cover />
           </v-col>
 
           <!-- Text side -->
@@ -36,15 +33,7 @@ const { carouselItems } = storeToRefs(store);
               <div class="text-caption text-primary text-uppercase mb-1">{{ item.title }}</div>
               <div class="text-h6 font-weight-bold mb-2">{{ item.subtitle }}</div>
               <div class="text-body-2 text-medium-emphasis mb-4">{{ item.description }}</div>
-              <v-btn
-                color="primary"
-                variant="flat"
-                rounded="pill"
-                size="small"
-                class="text-caption text-uppercase"
-              >
-                View Details
-              </v-btn>
+              <v-btn color="primary" variant="flat" rounded="pill" size="small" class="text-caption text-uppercase"> View Details </v-btn>
             </div>
           </v-col>
         </v-row>
